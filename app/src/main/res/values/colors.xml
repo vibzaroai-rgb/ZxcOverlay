@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#07040F</color>
+    <color name="surface">#120A1E</color>
+    <color name="surface_light">#1C1030</color>
+    <color name="purple">#B400FF</color>
+    <color name="purple_light">#E040FB</color>
+    <color name="purple_dark">#5A0A8C</color>
+    <color name="silver">#E6E0EE</color>
+    <color name="silver_dim">#9A90A8</color>
+    <color name="green">#3DDC84</color>
+    <color name="danger">#FF3B5C</color>
+</resources>

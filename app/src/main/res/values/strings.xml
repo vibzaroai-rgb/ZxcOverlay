@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ZXC Panel</string>
+    <string name="tagline">FLOATING OVERLAY</string>
+    <string name="permission_needed">Permission needed: Display over other apps</string>
+    <string name="permission_granted">Permission granted</string>
+    <string name="status_running">Overlay is running</string>
+    <string name="status_stopped">Overlay is stopped</string>
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="hint">Tap START, allow \"Display over other apps\", then come back and tap START again. A floating bubble will appear above your other apps.</string>
+    <string name="panel_title">ZXC</string>
+    <string name="panel_subtitle">CONTROL PANEL</string>
+    <string name="btn_1">Button 1</string>
+    <string name="btn_2">Button 2</string>
+    <string name="btn_3">Button 3</string>
+    <string name="btn_4">Button 4</string>
+    <string name="ready">READY</string>
+    <string name="notif_channel">Overlay service</string>
+    <string name="notif_title">ZXC Panel is running</string>
+    <string name="notif_text">Tap the floating bubble to open the panel</string>
+    <string name="notif_stop">Stop</string>
+</resources>
